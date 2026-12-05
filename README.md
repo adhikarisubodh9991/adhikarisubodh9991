@@ -4,7 +4,7 @@
 
 <br>
 
-<div><b> Hi, I'm Human</b></div>
+<div><b> I am Human</b></div>
 
 </div>
 
